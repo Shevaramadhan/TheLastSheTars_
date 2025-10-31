@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=IDamageable
+comment0.text=\r\n\ Interface\ IDamageable\r\n\ Semua\ objek\ yang\ bisa\ menerima\ damage\ (seperti\ Hero\ dan\ Enemy)\ wajib\ memiliki\ method\ ini.\r\n
+comment1.params=damage
+comment1.target=void\ takeDamage(int)
+comment2.params=
+comment2.target=int\ getHealth()
+comment3.params=
+comment3.target=boolean\ isDead()
+comment4.params=
+comment4.target=int\ getMaxHealth()
+numComments=5

@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=StartButton
+comment0.text=\r\n\ Tombol\ "Start\ Adventure"\ transparan\ yang\ diletakkan\ di\ atas\ teks\r\n\ pada\ gambar\ latar\ belakang.\r\n\ @version\ (StartMenu\ v3\ -\ Tombol\ Transparan\ Final)\r\n
+comment1.params=
+comment1.target=StartButton()
+comment1.text=\r\n\ Constructor\ -\ Membuat\ gambar\ transparan\ seukuran\ area\ tombol.\r\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ Act\ -\ periksa\ apakah\ tombol\ diklik.\r\n
+numComments=3

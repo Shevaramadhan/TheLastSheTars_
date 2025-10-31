@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=HealthBar
+comment0.text=\r\n\ HealthBar\ ini\ menampilkan\ HP\ dari\ Actor\ target\ (Hero).\r\n\ Dia\ akan\ menggambar\ ulang\ dirinya\ sendiri\ setiap\ frame.\r\n\r\n\ @author\ (Nama\ Kamu)\r\n\ @version\ (Versi\ 15.2\ -\ Final)\r\n
+comment1.params=target
+comment1.target=HealthBar(Hero)
+comment1.text=\r\n\ Constructor\ HealthBar.\r\n\ Membutuhkan\ Hero\ mana\ yang\ harus\ 'diawasi'.\r\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ Metode\ Act\ -\ berjalan\ terus\ menerus.\r\n\ Tugas\ utamanya\ adalah\ menggambar\ ulang\ bar\ HP.\r\n
+comment3.params=
+comment3.target=void\ updateBar()
+comment3.text=\r\n\ Metode\ utama\ untuk\ menggambar\ ulang\ bar\ HP.\r\n
+numComments=4

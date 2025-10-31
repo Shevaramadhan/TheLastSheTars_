@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=IRangedAttack
+comment0.text=\r\n\ Interface\ IRangedAttack\r\n\ Untuk\ karakter\ atau\ musuh\ yang\ bisa\ menyerang\ jarak\ jauh.\r\n
+comment1.params=
+comment1.target=void\ shootProjectile()
+comment2.params=
+comment2.target=int\ getProjectileDamage()
+comment3.params=
+comment3.target=int\ getProjectileSpeed()
+numComments=4

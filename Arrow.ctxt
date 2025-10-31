@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=Arrow
+comment0.text=\r\n\ Kelas\ Arrow\ -\ proyektil\ panah\ dengan\ arah\ menuju\ posisi\ hero\ terakhir.\r\n
+comment1.params=owner\ facingRight\ damage\ speed\ startX\ startY\ targetX\ targetY
+comment1.target=Arrow(greenfoot.Actor,\ boolean,\ int,\ int,\ int,\ int,\ int,\ int)
+comment2.params=
+comment2.target=void\ act()
+numComments=3

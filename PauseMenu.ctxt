@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=PauseMenu
+comment0.text=\r\n\ Layar\ Pause\ Menu.\ Muncul\ saat\ 'ESC'\ ditekan.\r\n\ @version\ (PauseMenu\ v1)\r\n
+comment1.params=previousWorld
+comment1.target=PauseMenu(greenfoot.World)
+comment1.text=\r\n\ Constructor\ PauseMenu.\r\n\ @param\ previousWorld\ World\ game\ (MyWorld,\ MyWorld2,\ dll.)\ yang\ sedang\ dijeda.\r\n
+comment2.params=
+comment2.target=void\ prepare()
+comment2.text=\r\n\ Menambahkan\ tombol-tombol\ ke\ layar\ pause.\r\n
+comment3.params=
+comment3.target=void\ act()
+numComments=4

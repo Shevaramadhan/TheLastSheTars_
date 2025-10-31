@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=ArcherIcon
+comment0.text=\r\n\ Ikon\ pilihan\ untuk\ karakter\ Archer,\ dengan\ animasi\ idle.\r\n\ Memuat\ frame\ dari\ file\ individual\ (misal\:\ Archer_idle1.png).\r\n\ @version\ (HeroSelect\ v1.3\ -\ Load\ Individual\ Files)\r\n
+comment1.params=
+comment1.target=ArcherIcon()
+comment1.text=\r\n\ Constructor\ -\ Memuat\ animasi\ idle.\r\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ Act\ -\ Mainkan\ animasi\ dan\ cek\ klik\ mouse.\r\n
+comment3.params=
+comment3.target=void\ animateIdle()
+comment3.text=\r\n\ Memainkan\ animasi\ idle.\r\n\ (Diambil\ dari\ logika\ animate(false)\ di\ contoh\ Archer)\r\n
+comment4.params=
+comment4.target=void\ loadAnimations()
+comment4.text=\r\n\ Memuat\ aset\ animasi\ idle.\r\n\ (Diambil\ dari\ loadAnimations()\ di\ contoh\ Archer)\r\n
+comment5.params=baseName\ count
+comment5.target=greenfoot.GreenfootImage[]\ loadFrames(java.lang.String,\ int)
+comment5.text=\r\n\ Helper\ untuk\ memuat\ frame\ dari\ file\ individual\ (misal\:\ Archer_idle1.png,\ ...)\r\n\ (Diambil\ dari\ contoh\ Archer.java)\r\n
+numComments=6

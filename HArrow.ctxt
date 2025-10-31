@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=HArrow
+comment0.text=\r\n\ Arrow\ \u2014\ proyektil\ yang\ ditembakkan\ oleh\ Archer.\r\n\ Mengunci\ target\ (Enemy)\ dan\ bergerak\ menuju\ target\ sampai\ mengenai\ atau\ target\ mati.\r\n
+comment1.params=target\ speed\ damage\ facing
+comment1.target=HArrow(Enemy,\ int,\ int,\ java.lang.String)
+comment2.params=
+comment2.target=void\ act()
+numComments=3

@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=CreditsPanel
+comment0.text=\r\n\ Aktor\ pop-up\ yang\ menampilkan\ kredit\ game.\r\n\ Menggambar\ sendiri\ semua\ teks\ dan\ tombol\ "Kembali".\r\n\ @version\ (SimpleMenu\ v1)\r\n
+comment1.params=
+comment1.target=CreditsPanel()
+comment1.text=\r\n\ Constructor\:\ Membuat\ seluruh\ tampilan\ pop-up.\r\n
+comment2.params=img\ text\ x\ y
+comment2.target=void\ drawCenteredString(greenfoot.GreenfootImage,\ java.lang.String,\ int,\ int)
+comment2.text=\r\n\ Helper\ untuk\ menggambar\ teks\ di\ tengah.\r\n
+comment3.params=
+comment3.target=void\ act()
+comment3.text=\r\n\ Act\:\ Cek\ apakah\ tombol\ "Kembali"\ diklik.\r\n
+numComments=4

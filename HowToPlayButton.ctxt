@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=HowToPlayButton
+comment0.text=\r\n\ Tombol\ transparan\ untuk\ layar\ "How\ to\ Play".\r\n\ @version\ (Menu\ v2)\r\n
+comment1.params=
+comment1.target=HowToPlayButton()
+comment2.params=
+comment2.target=void\ act()
+numComments=3

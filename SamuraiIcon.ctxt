@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=SamuraiIcon
+comment0.text=\r\n\ Ikon\ pilihan\ untuk\ karakter\ Samurai,\ sekarang\ dengan\ animasi\ idle.\r\n\ @version\ (HeroSelect\ v1.2)\r\n
+comment1.params=
+comment1.target=SamuraiIcon()
+comment1.text=\r\n\ Constructor\ -\ Memuat\ animasi\ idle.\r\n
+comment2.params=
+comment2.target=void\ act()
+comment2.text=\r\n\ Act\ -\ Mainkan\ animasi\ dan\ cek\ klik\ mouse.\r\n
+comment3.params=
+comment3.target=void\ animateIdle()
+comment3.text=\r\n\ Memainkan\ animasi\ idle.\r\n
+comment4.params=
+comment4.target=void\ loadAnimation()
+comment4.text=\r\n\ Memuat\ frame\ animasi\ dari\ spritesheet.\r\n
+numComments=5

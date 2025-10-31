@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=StartMenuWorld
+comment0.text=\r\n\ Layar\ menu\ awal\ permainan\ "The\ Last\ SheTars".\r\n\ @version\ (StartMenu\ v2\ -\ GUI\ Baru)\r\n
+comment1.params=
+comment1.target=StartMenuWorld()
+comment1.text=\r\n\ Constructor\ untuk\ StartMenuWorld.\r\n
+comment2.params=
+comment2.target=void\ prepare()
+comment2.text=\r\n\ Menyiapkan\ menu\ dengan\ latar\ belakang\ baru\ dan\ tombol.\r\n
+comment3.params=
+comment3.target=void\ act()
+numComments=4

@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=EnemyHealthBar
+comment0.text=\r\n\ HealthBar\ ini\ menampilkan\ HP\ dari\ Enemy\ target\ dan\ mengikutinya.\r\n\ Dibuat\ secara\ otomatis\ oleh\ Enemy\ saat\ ditambahkan\ ke\ World.\r\n\r\n\ @author\ (Nama\ Kamu)\r\n\ @version\ (Final\ -\ Otomatis)\r\n
+comment1.params=target
+comment1.target=EnemyHealthBar(Enemy)
+comment1.text=\r\n\ Constructor\ EnemyHealthBar.\ Membutuhkan\ target\ Enemy.\r\n
+comment2.params=world
+comment2.target=void\ addedToWorld(greenfoot.World)
+comment2.text=\r\n\ Dipanggil\ saat\ Actor\ ditambahkan\ ke\ World.\r\n\ Atur\ posisi\ awal\ agar\ langsung\ pas.\r\n
+comment3.params=
+comment3.target=void\ act()
+comment3.text=\r\n\ Metode\ Act\ -\ Update\ bar\ dan\ posisi\ setiap\ frame.\r\n
+comment4.params=
+comment4.target=void\ updateBar()
+comment4.text=\r\n\ Menggambar\ ulang\ bar\ HP\ berdasarkan\ HP\ target.\r\n
+comment5.params=
+comment5.target=void\ followTarget()
+comment5.text=\r\n\ Mengatur\ posisi\ HealthBar\ agar\ mengikuti\ target\ Enemy.\r\n
+numComments=6

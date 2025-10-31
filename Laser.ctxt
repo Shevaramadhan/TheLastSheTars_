@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=Laser
+comment1.params=angle\ startX\ startY
+comment1.target=Laser(int,\ int,\ int)
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ animate()
+comment4.params=
+comment4.target=void\ loadFrames()
+comment5.params=
+comment5.target=void\ checkHit()
+comment5.text=\r\n\ Memeriksa\ tabrakan\ menggunakan\ matematika\ garis-lingkaran.\r\n
+comment6.params=x1\ y1\ x2\ y2\ cx\ cy\ r
+comment6.target=boolean\ isIntersectingLine(int,\ int,\ int,\ int,\ int,\ int,\ int)
+comment6.text=\r\n\ Fungsi\ matematika\ untuk\ memeriksa\ persinggungan\ antara\ segmen\ garis\ dan\ lingkaran.\r\n\ (Anda\ tidak\ perlu\ memahami\ detail\ matematikanya,\ cukup\ gunakan\ saja).\r\n
+numComments=7

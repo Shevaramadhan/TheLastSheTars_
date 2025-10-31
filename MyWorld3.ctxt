@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=MyWorld3
+comment0.text=\r\n\ MyWorld3\ \u2014\ Level\ 3\ (Final\ Stage)\r\n\ Struktur\ sama\ seperti\ MyWorld2,\ hanya\ berbeda\ di\ komposisi\ musuh\ dan\ Game\ Win.\r\n
+comment1.params=playerHero
+comment1.target=MyWorld3(Hero)
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ prepare()
+comment3.text=Persiapan\ awal\ Level\ 3
+comment4.params=
+comment4.target=void\ startNextWave()
+comment5.params=waveNumber
+comment5.target=void\ spawnWave(int)
+comment5.text=Spawn\ musuh\ tiap\ wave
+comment6.params=
+comment6.target=void\ completeLevel()
+comment6.text=Ketika\ semua\ wave\ selesai
+numComments=7

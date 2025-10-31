@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=MyWorld2
+comment0.text=\r\n\ MyWorld2\ \u2014\ Level\ 2\ dengan\ sistem\ WAVE\ (aman\ saat\ transisi\ dari\ MyWorld1).\r\n
+comment1.params=playerHero
+comment1.target=MyWorld2(Hero)
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ prepare()
+comment4.params=
+comment4.target=void\ startNextWave()
+comment5.params=waveNumber
+comment5.target=void\ spawnWave(int)
+comment6.params=
+comment6.target=void\ completeLevel()
+numComments=7
